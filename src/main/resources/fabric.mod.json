@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "bonemealsugarcane",
+  "version": "${version}",
+  "name": "Bone Meal Sugar Cane",
+  "description": "Allows using bone meal on sugar cane to accelerate growth.",
+  "authors": ["FallenLeaf_Z"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/bonemealsugarcane/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.bonemealsugarcane.BoneMealSugarCaneMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
